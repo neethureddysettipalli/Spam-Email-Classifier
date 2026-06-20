@@ -22,10 +22,9 @@
 
  ## Results
 
-   Model               |   Accuracy
-  ---------------------------------
-   Naive Bayes         |   97.85%
-   Logistic Regression |   97.76%
+   Model | Accuracy
+   Naive Bayes |  97.85%
+   Logistic Regression | 97.76%
 
  ## Conclusion
 
