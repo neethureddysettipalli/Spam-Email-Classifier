@@ -16,8 +16,10 @@
 ## Technologies Used
 
     - Python
+    - Numpy
     - Pandas
     - Scikit-learn
+    - Matplotlib
 
  ## Results
 
