@@ -18,7 +18,6 @@
     - Python
     - Pandas
     - Scikit-learn
-    - Jupyter Notebook
 
  ## Results
 
